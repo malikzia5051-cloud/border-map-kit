@@ -4,9 +4,10 @@ Pick two countries, get a vertical 3D border video. One HTML file, runs in your 
 
 **Open it:** https://malikzia5051-cloud.github.io/border-map-kit/
 
-1. Choose a country and its neighbour.
-2. Write a hook, a few captions and a last line.
-3. Press **Export MP4**. You get a silent 1080x1920 video, so add your own voice or sound.
+1. Unlock it: paste the link of the launch post and follow [@ziaullah5051](https://x.com/ziaullah5051) on X. It is free and stays unlocked in that browser.
+2. Choose a country and its neighbour.
+3. Write a hook, a few captions and a last line.
+4. Press **Export MP4**. You get a silent 1080x1920 video, so add your own voice or sound.
 
 Export needs a recent Chrome or Edge on a computer.
 
